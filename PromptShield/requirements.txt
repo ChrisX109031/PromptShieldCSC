@@ -1,0 +1,13 @@
+# Core (evaluation harness and trained detector)
+torch>=2.0
+transformers>=4.40
+
+# Detector metrics on public datasets (src/eval_detector.py)
+datasets>=2.18
+
+# Demo app and real local model (src/promptshield_app.py, --agent ollama)
+streamlit>=1.30
+ollama>=0.4
+
+# Tests
+pytest>=8.0

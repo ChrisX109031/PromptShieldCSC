@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+
+# Trained model (about 257 MB; recreate with notebooks/promptshield_detector_colab.ipynb)
+promptshield_detector/
+promptshield_detector*.zip
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+.ruff_cache/
